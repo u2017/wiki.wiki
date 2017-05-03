@@ -1,5 +1,3 @@
-# <p align="center">翻墙看天下</p>
-
 <p align="center"><img src="https://cloud.githubusercontent.com/assets/21152633/25570321/ad9eaf5c-2e13-11e7-98cb-b81b84944ab0.PNG"></p>
 
 ## <p align="center">【坊间真言】防火墙是不是弄反了？</p>
@@ -10,7 +8,7 @@
 #### <p align="center">好像是专门和自己人过不去。</p>
 
 
-<p align="center"><img src="https://cloud.githubusercontent.com/assets/21152633/25570486/290fc9cc-2e15-11e7-8090-bba8d5abdc10.PNG"></p>
+<p align="center"><a href="https://git.io/fgp"><img src="https://cloud.githubusercontent.com/assets/21152633/25570486/290fc9cc-2e15-11e7-8090-bba8d5abdc10.PNG"></a></p>
 
 <p align="center"><b>持续翻墙方法</b>
 <p align="center">1、:point_right:<a href="http://funp.net/587463">点击此处</a>，等候25秒后，点击“現在下載該文件”即可下载。</p>
@@ -76,6 +74,16 @@
 <h4>● <a href="https://github.com/u2017/u2017/issues/36">反右运动——浸血的世界纪录 </a>● <a href="https://github.com/u2017/u2017/issues/37">大饥荒纪实：中共三年人祸致死四千万人</a>● <a href="https://github.com/u2017/u2017/issues/38">中共的杀人历史 </a></h4>
 <h4>● <a href="https://github.com/u2017/u2017/issues/39">共产主义远比纳粹邪恶 </a>● <a href="https://github.com/u2017/u2017/issues/40">感情代替不了理智 </a></h4>
 
+<hr>
+
+<h3>✪神传中华文明✪</h3>
+
+![default](https://cloud.githubusercontent.com/assets/21152633/25661055/79027b2e-2ffe-11e7-927f-dc7f0a5d91aa.PNG)
+<h4>● <a href="https://github.com/u2017/u2017/issues/41">出善念与行善举的福报 </a></h4>
+<h4>● <a href="https://github.com/u2017/u2017/issues/42">仁心救民 善有善报 </a></h4>
+<h4>● <a href="https://github.com/u2017/u2017/issues/43">康熙皇帝德政二三事 </a></h4>
+<h4>● <a href="https://github.com/u2017/u2017/issues/44">厚道待人　才能长久  </a></h4>
+<h4>● <a href="https://github.com/u2017/u2017/issues/45">善者无殃　德厚家昌</a></h4>
 
 
 
@@ -94,5 +102,5 @@
 网聚全球焦点，精粹资源入门。有感于中共实行网络过滤与封锁，民众迫切需要了解现实的真相，一些志愿者怀着对中国社会和中华民族的责任感与使命感，创办了一家分享全球精粹资源、拥有优秀网络技术的网站。网门包含新闻、评论、影视、音乐、绘画、书籍、网站、软件等内容，揭开网络时代的新视角，引领网络时代的新风尚。
 
 <h4>👇 👇点击图片进入《网门》👇 👇</h4>
-<p><h4><a href="https://s3.ap-northeast-2.amazonaws.com/ogates/ogMove.htm"><img src="https://cloud.githubusercontent.com/assets/21152633/25344374/7cc5df82-2944-11e7-8993-420357379a52.jpg"></p></a></ul></p>
+<p><h4><a href="https://s3.ap-northeast-2.amazonaws.com/ogates/oGate.htm?ogLike&from=oGate"><img src="https://cloud.githubusercontent.com/assets/21152633/25344374/7cc5df82-2944-11e7-8993-420357379a52.jpg"></p></a></ul></p>
 
